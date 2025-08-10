@@ -1,0 +1,6 @@
+xgit clone https://github.com/CHPWD/cheapshot-pwa.git
+cd cheapshot-pwa
+# zet hier je bestanden
+git add .
+git commit -m "Initial PWA"
+git push origin main
